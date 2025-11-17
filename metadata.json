@@ -1,0 +1,5 @@
+{
+  "name": "FlowChat",
+  "description": "A modern, responsive chat application interface inspired by popular messaging apps like WhatsApp and Telegram. This is a UI/UX prototype demonstrating a complete chat experience, including login, chat lists, conversation views, and detailed settings pages, all within a single-page React application.",
+  "requestFramePermissions": []
+}
